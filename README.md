@@ -22,7 +22,7 @@ ML_Assignment/
 │   └── yellow_tripdata_2024-01.parquet
 │
 ├── models/
-│   └── model.pkl
+    └── model.pkl (generated after running train.py)![alt text](image.png)
 │
 ├── src/
 │   ├── train.py
@@ -40,6 +40,11 @@ ML_Assignment/
 
 ```bash
 python src/train.py
+```
+This command trains the model and generates:
+
+```text
+models/model.pkl
 ```
 
 ## Run the API
